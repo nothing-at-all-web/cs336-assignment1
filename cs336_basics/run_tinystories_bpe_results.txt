@@ -1,0 +1,4 @@
+训练耗时: 336.96 秒                                                                                                  
+峰值内存: 7.07 GB                                                                          
+词表大小: 10000, merge 数: 9743
+最长 token: b' accomplishment'
