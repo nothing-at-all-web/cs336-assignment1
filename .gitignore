@@ -1,0 +1,6 @@
+data/
+checkpoint*.pt
+__pycache__/
+*.pyc
+*.log
+EOF
